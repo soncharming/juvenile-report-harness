@@ -157,9 +157,9 @@ HTML = """<!DOCTYPE html>
     <div>
       <div class="panel-title">예시 케이스 불러오기</div>
       <div class="case-btns">
-        <button class="case-btn c1" onclick="loadCase(1)">📋 케이스 1 — 초범·경미 (훈방 예상)</button>
+        <button class="case-btn c1" onclick="loadCase(1)">📋 케이스 1 — 초범·경미 (선도조건부 훈방 예상)</button>
         <button class="case-btn c2" onclick="loadCase(2)">📋 케이스 2 — 재범·폭력 (즉결심판 예상)</button>
-        <button class="case-btn c3" onclick="loadCase(3)">📋 케이스 3 — 가출·복합 (지원결정 예상)</button>
+        <button class="case-btn c3" onclick="loadCase(3)">📋 케이스 3 — 가출·복합 (즉심/입건 및 지원결정 예상)</button>
       </div>
     </div>
     <div style="flex:1;display:flex;flex-direction:column;gap:.5rem;">
